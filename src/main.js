@@ -1,5 +1,6 @@
 import "./style.css";
 import { status } from "./data/status.js";
+import { initWeather } from "./weather.js";
 
 const statusGrid = document.querySelector("[data-status-grid]");
 const statusUpdated = document.querySelector("[data-status-updated]");
@@ -218,6 +219,8 @@ const observer = new IntersectionObserver(
 
 document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
 
+initWeather();
+
 document.querySelectorAll("details").forEach((detail) => {
   detail.addEventListener("toggle", () => {
     if (!detail.open) return;
@@ -233,3 +236,10 @@ window.addEventListener("load", () => {
   const target = document.querySelector(window.location.hash);
   window.setTimeout(() => target?.scrollIntoView({ block: "start" }), 120);
 });
+
+// Register the service worker for PWA / offline support (production only).
+if ("serviceWorker" in navigator && import.meta.env.PROD) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js").catch(() => {});
+  });
+}

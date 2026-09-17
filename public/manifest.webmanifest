@@ -1,0 +1,20 @@
+{
+  "name": "大深沢橋・鳴子峡ガイド",
+  "short_name": "大深沢橋",
+  "description": "宮城県大崎市・鳴子峡を代表する大深沢橋。紅葉の見頃、展望台、遊歩道、駐車場、アクセス、周辺の温泉と食事を写真と地図で紹介します。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3efe6",
+  "theme_color": "#28392f",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

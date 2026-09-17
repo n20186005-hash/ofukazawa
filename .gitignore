@@ -1,15 +1,35 @@
+# ===== ofukazawa.com — デプロイ不要ファイル =====
+# Cloudflare Workers へ手動デプロイする場合、実際にアップロードされるのは
+#   dist/（vite ビルド成果物）＋ worker.js ＋ wrangler.jsonc
+# のみです。以下はビルド・開発時にのみ必要で、アップロード不要です。
+
+# 依存関係（展開せずに再インストールする）
 node_modules/
+
+# ビルド成果物（wrangler が dist/ をアップロードするので git では無視）
 dist/
+
+# 環境変数・シークレット
 .env
+.env.*
+!.env.example
 .dev.vars
 .dev.vars.*
 !.dev.vars.example
 *.local
+
+# ローカル開発・エディタ
 .DS_Store
 *.log
-apps/web/src/routeTree.gen.ts
+*.tsbuildinfo
+coverage/
+.claude/
+.idea/
+.vscode/
+
+# リリース管理・一時フォルダ
 releases/
 
-
-.astro
+# Cloudflare ローカル状態
 .wrangler/
+.astro/
