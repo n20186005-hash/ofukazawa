@@ -1,5 +1,14 @@
 const CACHE = "ofukazawa-v1";
-const PRECACHE = ["/", "/index.html", "/manifest.webmanifest", "/favicon.svg"];
+const PRECACHE = [
+  "/",
+  "/index.html",
+  "/narukokyo-autumn/",
+  "/walking-trails/",
+  "/access-parking/",
+  "/mikaeribashi/",
+  "/manifest.webmanifest",
+  "/favicon.svg"
+];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

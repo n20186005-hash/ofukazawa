@@ -4,6 +4,8 @@ import { initWeather } from "./weather.js";
 
 const statusGrid = document.querySelector("[data-status-grid]");
 const statusUpdated = document.querySelector("[data-status-updated]");
+const statusTitle = document.querySelector("[data-status-title]");
+const statusIntro = document.querySelector("[data-status-intro]");
 
 if (statusGrid) {
   statusGrid.innerHTML = status.items
@@ -18,6 +20,8 @@ if (statusGrid) {
     .join("");
 }
 
+if (statusTitle && status.heading) statusTitle.textContent = status.heading;
+if (statusIntro && status.intro) statusIntro.textContent = status.intro;
 if (statusUpdated) statusUpdated.textContent = `最終確認：${status.lastUpdated}`;
 
 const routes = {
@@ -39,8 +43,8 @@ const routes = {
     number: "02",
     label: "CLASSIC",
     title: "90分で、谷の近くへ。",
-    description: "見晴台から中山平側遊歩道へ。回顧橋まで往復し、最後に大深沢橋を歩く、初めての方におすすめの順路です。",
-    steps: ["見晴台", "中山平側入口", "回顧橋", "大深沢橋"],
+    description: "見晴台から中山平側遊歩道へ。回顧橋（かいこばし）まで往復し、最後に大深沢橋を歩く、初めての方におすすめの順路です。",
+    steps: ["見晴台", "中山平側入口", "回顧橋（かいこばし）", "大深沢橋"],
     facts: [
       ["歩行距離", "約1.7km"],
       ["階段", "やや多い"],
