@@ -14,7 +14,10 @@ export default {
         yubikan: r("places/yubikan/index.html"),
         "naruko-dam": r("places/naruko-dam/index.html"),
         "naruko-onsen-shrine": r("places/naruko-onsen-shrine/index.html"),
-        "shintoro-no-yu": r("places/shintoro-no-yu/index.html")
+        "shintoro-no-yu": r("places/shintoro-no-yu/index.html"),
+        "matsuyama-ohonmaru-park": r("places/matsuyama-ohonmaru-park/index.html"),
+        "osaki-hachiman-tajiri": r("places/osaki-hachiman-tajiri/index.html"),
+        "hie-shrine-tajiri": r("places/hie-shrine-tajiri/index.html")
       }
     }
   }
