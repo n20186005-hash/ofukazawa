@@ -24,7 +24,11 @@ export default {
         "arao-park-furukawa": r("places/arao-park-furukawa/index.html"),
         "yoshino-sakuzo-museum": r("places/yoshino-sakuzo-museum/index.html"),
         "odae-gallery": r("places/odae-gallery/index.html"),
-        "michinoeki-osaki": r("places/michinoeki-osaki/index.html")
+        "michinoeki-osaki": r("places/michinoeki-osaki/index.html"),
+        "taki-no-yu": r("places/taki-no-yu/index.html"),
+        "kaori-no-yu": r("places/kaori-no-yu/index.html"),
+        "matsuyama-history-museum": r("places/matsuyama-history-museum/index.html"),
+        "matsuyama-sake-museum": r("places/matsuyama-sake-museum/index.html")
       }
     }
   }
