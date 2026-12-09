@@ -17,7 +17,10 @@ export default {
         "shintoro-no-yu": r("places/shintoro-no-yu/index.html"),
         "matsuyama-ohonmaru-park": r("places/matsuyama-ohonmaru-park/index.html"),
         "osaki-hachiman-tajiri": r("places/osaki-hachiman-tajiri/index.html"),
-        "hie-shrine-tajiri": r("places/hie-shrine-tajiri/index.html")
+        "hie-shrine-tajiri": r("places/hie-shrine-tajiri/index.html"),
+        "furukawa-kamuro": r("places/furukawa-kamuro/index.html"),
+        "shounkaku-tea-house": r("places/shounkaku-tea-house/index.html"),
+        "kabukuri-numa": r("places/kabukuri-numa/index.html")
       }
     }
   }
