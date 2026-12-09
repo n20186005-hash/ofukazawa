@@ -11,7 +11,10 @@ export default {
         trails: r("walking-trails/index.html"),
         access: r("access-parking/index.html"),
         mikaeribashi: r("mikaeribashi/index.html"),
-        yubikan: r("places/yubikan/index.html")
+        yubikan: r("places/yubikan/index.html"),
+        "naruko-dam": r("places/naruko-dam/index.html"),
+        "naruko-onsen-shrine": r("places/naruko-onsen-shrine/index.html"),
+        "shintoro-no-yu": r("places/shintoro-no-yu/index.html")
       }
     }
   }
