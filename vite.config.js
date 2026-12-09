@@ -32,7 +32,11 @@ export default {
         "ala-date-michinoeki": r("places/ala-date-michinoeki/index.html"),
         "haguroyama-park-furukawa": r("places/haguroyama-park-furukawa/index.html"),
         "kejonuma-kodainosato": r("places/kejonuma-kodainosato/index.html"),
-        "kirigome-yaki-museum": r("places/kirigome-yaki-museum/index.html")
+        "kirigome-yaki-museum": r("places/kirigome-yaki-museum/index.html"),
+        "poppoland": r("places/poppoland/index.html"),
+        "sambongi-lignite-museum": r("places/sambongi-lignite-museum/index.html"),
+        "kirifuse-numa": r("places/kirifuse-numa/index.html"),
+        "sambongi-tateyama-park": r("places/sambongi-tateyama-park/index.html")
       }
     }
   }
