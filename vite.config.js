@@ -36,7 +36,11 @@ export default {
         "poppoland": r("places/poppoland/index.html"),
         "sambongi-lignite-museum": r("places/sambongi-lignite-museum/index.html"),
         "kirifuse-numa": r("places/kirifuse-numa/index.html"),
-        "sambongi-tateyama-park": r("places/sambongi-tateyama-park/index.html")
+        "sambongi-tateyama-park": r("places/sambongi-tateyama-park/index.html"),
+        "kankaku-museum": r("places/kankaku-museum/index.html"),
+        "iwadeyama-castle-park": r("places/iwadeyama-castle-park/index.html"),
+        "kiyotaki-fudo": r("places/kiyotaki-fudo/index.html"),
+        "shitomae-seki": r("places/shitomae-seki/index.html")
       }
     }
   }
