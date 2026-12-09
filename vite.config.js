@@ -20,7 +20,11 @@ export default {
         "hie-shrine-tajiri": r("places/hie-shrine-tajiri/index.html"),
         "furukawa-kamuro": r("places/furukawa-kamuro/index.html"),
         "shounkaku-tea-house": r("places/shounkaku-tea-house/index.html"),
-        "kabukuri-numa": r("places/kabukuri-numa/index.html")
+        "kabukuri-numa": r("places/kabukuri-numa/index.html"),
+        "arao-park-furukawa": r("places/arao-park-furukawa/index.html"),
+        "yoshino-sakuzo-museum": r("places/yoshino-sakuzo-museum/index.html"),
+        "odae-gallery": r("places/odae-gallery/index.html"),
+        "michinoeki-osaki": r("places/michinoeki-osaki/index.html")
       }
     }
   }
