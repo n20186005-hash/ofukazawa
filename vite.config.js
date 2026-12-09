@@ -28,7 +28,11 @@ export default {
         "taki-no-yu": r("places/taki-no-yu/index.html"),
         "kaori-no-yu": r("places/kaori-no-yu/index.html"),
         "matsuyama-history-museum": r("places/matsuyama-history-museum/index.html"),
-        "matsuyama-sake-museum": r("places/matsuyama-sake-museum/index.html")
+        "matsuyama-sake-museum": r("places/matsuyama-sake-museum/index.html"),
+        "ala-date-michinoeki": r("places/ala-date-michinoeki/index.html"),
+        "haguroyama-park-furukawa": r("places/haguroyama-park-furukawa/index.html"),
+        "kejonuma-kodainosato": r("places/kejonuma-kodainosato/index.html"),
+        "kirigome-yaki-museum": r("places/kirigome-yaki-museum/index.html")
       }
     }
   }
